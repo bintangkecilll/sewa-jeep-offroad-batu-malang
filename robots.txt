@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /img/
+
+Sitemap: https://sewajeepoffroad-batumalang.com/sitemap.xml
+
+# Sewa Jeep Fun Offroad Batu Malang
+# Website by haidar
